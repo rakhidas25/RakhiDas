@@ -1,17 +1,17 @@
 /* Homepage: real-photo Spiti hero + page chrome.
-   A real photo of Key Monastery with the Langza Buddha, graded live for the hour of the
+   A real photo of Key Monastery in Spiti, graded live for the hour of the
    visitor's local sky. Drag the sun (day) or moon (night) across the real skyline to change
-   the hour; the whole page follows into light or dark. Click the Buddha to light butter lamps. */
+   the hour; the whole page follows into light or dark. Tap the sky for shooting stars. */
 (() => {
   const root = document.documentElement;
-  const scene = document.getElementById('scene'), photo = document.getElementById('photo'), bud = document.getElementById('buddha');
+  const scene = document.getElementById('scene'), photo = document.getElementById('photo');
   const cv = document.getElementById('sky'), ctx = cv.getContext('2d');
-  const gGold = document.getElementById('gradeGold'), gNight = document.getElementById('gradeNight'), lamps = document.getElementById('lamps');
+  const gGold = document.getElementById('gradeGold'), gNight = document.getElementById('gradeNight');
   const dn = document.getElementById('dn'), clock = document.getElementById('clock'), when = document.getElementById('when');
   const dragNote = document.getElementById('dragNote'), clickNote = document.getElementById('clickNote');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  let hour, live = true, dragging = false, W = 0, H = 0, dpr = 1, raf = 0, visible = true, dragged = false, lampOn = false, time = 0, last = performance.now();
+  let hour, live = true, dragging = false, W = 0, H = 0, dpr = 1, raf = 0, visible = true, dragged = false, time = 0, last = performance.now();
   const nowHour = () => { const d = new Date(); return d.getHours() + d.getMinutes() / 60; };
   hour = nowHour();
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -61,9 +61,7 @@
     const n = nightAmt(hour), g = goldAmt(hour);
     const f = `brightness(${(1 - .2 * g - .22 * n).toFixed(3)}) contrast(${(1 + .1 * g + .22 * n).toFixed(3)}) saturate(${(1 + .32 * g - .6 * n).toFixed(3)}) sepia(${(.42 * g).toFixed(3)})`;
     photo.style.filter = f;
-    bud.style.filter = f + ` saturate(${(.8 - .25 * n).toFixed(2)}) contrast(.93) brightness(${(1 - .55 * n).toFixed(2)}) sepia(${(.25 * n).toFixed(2)}) drop-shadow(10px 14px 18px rgba(0,0,0,.3))`;
     gGold.style.opacity = g.toFixed(3); gNight.style.opacity = n.toFixed(3);
-    lamps.style.opacity = Math.max(lampOn ? 1 : 0, n * .55).toFixed(2);
     root.style.setProperty('--pool', n > .5 ? '120,140,230' : g > .3 ? '255,170,110' : '255,236,200');
   }
 
@@ -104,8 +102,8 @@
     // hints follow their targets
     if (dragNote) { const flip = b.x > W - 150; dragNote.classList.toggle('flip', flip);
       dragNote.style.transform = `translate(${Math.round(flip ? b.x - 118 : b.x + 22)}px, ${Math.round(Math.max(6, b.y - 40))}px)`; }
-    if (clickNote) { const r = bud.getBoundingClientRect(), sr = scene.getBoundingClientRect();
-      clickNote.style.transform = `translate(${Math.round(r.right - sr.left - 10)}px, ${Math.round(r.top - sr.top + 10)}px)`; }
+    if (clickNote) { const left = b.x > W / 2; clickNote.classList.toggle('flip', !left);
+      clickNote.style.transform = `translate(${Math.round(left ? W * .1 : W * .9 - 230)}px, ${Math.round(H * .16)}px)`; }
     if (visible && ((!reduce && n > .02) || meteors.length)) raf = requestAnimationFrame(draw);
   }
   function start() { cancelAnimationFrame(raf); last = performance.now(); raf = requestAnimationFrame(draw); }
@@ -130,29 +128,30 @@
   }
 
   // ---------------------------------------------------------------- interaction
+  let moved = false;
   const local = e => { const r = scene.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-  const onBuddha = e => { const r = bud.getBoundingClientRect(); return e.clientX > r.left + r.width * .2 && e.clientX < r.right - r.width * .2 && e.clientY > r.top && e.clientY < r.bottom; };
   function hourFromX(x) { const t = clamp((x / W - .08) / .84, 0, .999); return isDay(hour) ? 6 + t * 12 : (18 + t * 12) % 24; }
-  function toggleLamps() {
+  function shower() {
     if (isDay(hour)) { live = false; hour = 21.5; sync(); try { localStorage.setItem('rk-theme', 'dark'); } catch (e) {} }   // the shower needs a night sky
-    starShower(); lampOn = true; bud.classList.add('blessed'); setTimeout(() => bud.classList.remove('blessed'), 900); clickNote?.classList.add('gone'); grade(); }
+    starShower(); clickNote?.classList.add('gone'); }
   scene.addEventListener('pointerdown', e => {
-    if (onBuddha(e)) { toggleLamps(); return; }
     const [x, y] = local(e), b = bodyPos(hour);
     if (Math.hypot(x - b.x, y - b.y) > 60) return;
-    dragging = true; live = false; scene.setPointerCapture(e.pointerId); scene.style.cursor = 'grabbing';
+    dragging = true; moved = true; live = false; scene.setPointerCapture(e.pointerId); scene.style.cursor = 'grabbing';
     if (!dragged) { dragged = true; dragNote?.classList.add('gone'); setTimeout(() => clickNote?.classList.add('show'), 600); setTimeout(() => clickNote?.classList.add('gone'), 9000); }
     e.preventDefault();
   });
   scene.addEventListener('pointermove', e => {
-    if (!dragging) { const [x, y] = local(e), b = bodyPos(hour); scene.style.cursor = Math.hypot(x - b.x, y - b.y) < 60 ? 'grab' : onBuddha(e) ? 'pointer' : ''; return; }
+    if (!dragging) { const [x, y] = local(e), b = bodyPos(hour); scene.style.cursor = Math.hypot(x - b.x, y - b.y) < 60 ? 'grab' : 'pointer'; return; }
     hour = hourFromX(local(e)[0]); sync();
   });
   const end = () => { dragging = false; scene.style.cursor = ''; };
+  // a tap (not a drag, not a scroll) anywhere on the sky away from the sun/moon rains shooting stars
+  scene.addEventListener('click', e => { if (moved) { moved = false; return; } const [x, y] = local(e), b = bodyPos(hour); if (Math.hypot(x - b.x, y - b.y) > 60) shower(); });
   scene.addEventListener('pointerup', end); scene.addEventListener('pointercancel', end);
   scene.tabIndex = 0;
   scene.addEventListener('keydown', e => {
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleLamps(); return; }
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); shower(); return; }
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
     e.preventDefault(); live = false; dragNote?.classList.add('gone');
     const t = clamp(arcT(hour) + (e.key === 'ArrowRight' ? 1 : -1) / 48, 0, .999);
@@ -163,8 +162,8 @@
   setInterval(() => { if (live) { hour = nowHour(); sync(); } }, 30000);
   new IntersectionObserver(([en]) => { visible = en.isIntersecting; if (visible) start(); else cancelAnimationFrame(raf); }).observe(scene);
   addEventListener('resize', resize);
-  bud.addEventListener('load', () => draw());
-  setTimeout(() => { if (!dragged) dragNote?.classList.add('gone'); }, 14000);
+  photo.addEventListener('load', () => draw());
+  setTimeout(() => { if (!dragged) { dragNote?.classList.add('gone'); clickNote?.classList.add('show'); setTimeout(() => clickNote?.classList.add('gone'), 8000); } }, 14000);
 
   // ---------------------------------------------------------------- rest of the page
   const tr = document.getElementById('track');
