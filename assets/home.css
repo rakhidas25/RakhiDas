@@ -336,6 +336,8 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
   .bar .short{display:inline}
   .career{padding:22px 18px 24px}
   .bar{height:36px;padding:0 10px;font-size:12px;min-width:58px}
+  .bar{min-width:max-content;max-width:calc(100% - var(--l,0%))}  /* short stints keep their full label */
+  .scene{height:clamp(400px,66vh,600px);height:clamp(400px,66svh,600px)}  /* keeps the status line clear of the dock */
   .axis span:nth-child(even){display:none}
   .panel-main{grid-template-columns:44px minmax(0,1fr)}
   .panel .logo{width:44px;height:44px}
@@ -371,6 +373,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
   .envelope{width:250px;height:160px;right:14%}
   .seal{top:70px}
 }
+@media (max-width:720px) and (max-height:700px){.scene{height:max(300px,calc(100vh - 290px));height:max(300px,calc(100svh - 290px))}}  /* short phones like the iPhone SE */
 @media (max-width:380px){
   .dock{gap:6px;bottom:max(12px,env(safe-area-inset-bottom))}
   .nav{padding:4px}
