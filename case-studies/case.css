@@ -365,3 +365,10 @@ ul,ol{list-style:none}
   *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
   .js .cs-reveal{opacity:1;transform:none}
 }
+
+/* portfolio rules: one contact button, quiet résumé link */
+.foot .acts{flex-direction:column;align-items:flex-end}
+.foot .quiet{text-align:right}
+.foot .quiet{margin:12px 0 0;font:400 13px/1.5 var(--mono,ui-monospace,monospace);opacity:.75}
+.foot .quiet a{border-bottom:1px solid currentColor}
+@media (max-width:820px){.foot .acts{align-items:flex-start}.foot .quiet{text-align:left}}

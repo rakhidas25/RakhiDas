@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Rakhi Das">
-<meta property="og:title" content="Booking a ride in a place you don’t know. — Malta Taxi case study">
+<meta property="og:title" content="The fare before you book, for riders new to Malta. — Malta Taxi case study">
 <meta property="og:description" content="A taxi app for Malta, where most riders are tourists: the fare before you commit, the car on a live map, and a flow short enough to finish on the kerb.">
 <meta property="og:url" content="https://rakhidas25.github.io/RakhiDas/case-studies/malta_taxi_case_study.html">
 <meta property="og:image" content="https://rakhidas25.github.io/RakhiDas/assets/og-malta_taxi.jpg">
@@ -33,7 +33,7 @@
   <p class="side-sub">Mobility · Product design</p>
   <nav class="toc">
 <a href="#overview"><i>01</i>Overview</a>
-<a href="#problem"><i>02</i>Problem → solution</a>
+<a href="#problem"><i>02</i>Key decisions</a>
 <a href="#screens"><i>03</i>Key screens</a>
 <a href="#outcome"><i>04</i>Outcome</a>
   </nav>
@@ -51,18 +51,18 @@
   <header class="cs-shell cs-hero split" id="overview">
     <div class="hero-text">
       <p class="cs-kicker cs-reveal">Mobility · Product design</p>
-      <h1 class="cs-hero-title cs-reveal">Booking a ride in a place <span class="cs-em">you don’t know</span>.</h1>
+      <h1 class="cs-hero-title cs-reveal">The fare <span class="cs-em">before you book</span>, for riders new to Malta.</h1>
       <p class="cs-hero-sub cs-reveal">A taxi app for Malta, where most riders are tourists: the fare before you commit, the car on a live map, and a flow short enough to finish on the kerb.</p>
       <div class="cs-hero-actions cs-reveal"><a class="btn btn-primary" href="#screens">See the screens <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><span class="read">2 min read</span></div>
     </div>
     <figure class="hero-media cs-reveal"><picture><source srcset="../public/MaltaTaxi/malta-devices.webp" type="image/webp"><img src="../public/MaltaTaxi/malta-devices.png" alt="Two iPhones showing the Malta Taxi onboarding screen and the location permission screen" width="1600" height="1200" fetchpriority="high" decoding="async"></picture></figure>
     <dl class="cs-meta cs-reveal"><div><dt>Role</dt><dd>UI/UX designer</dd></div><div><dt>Timeline</dt><dd>Jan – Jul 2024</dd></div><div><dt>Platform</dt><dd>iOS & Android</dd></div><div><dt>Deliverable</dt><dd>Mobile app design</dd></div></dl>
-    <div class="hero-tags cs-reveal"><div><span>Process</span><ol class="flow" aria-label="Process"><li>Rider needs</li><li>Sequence</li><li>Design</li><li>Deliver</li></ol></div><div><span>Skills</span><ul class="skills" aria-label="Skills shown"><li>Journey sequencing</li><li>Mobile UX</li><li>iOS & Android</li><li>Trust & transparency</li><li>Visual design</li></ul></div></div>
+    <div class="hero-tags cs-reveal"><div><span>Skills</span><ul class="skills" aria-label="Skills shown"><li>Journey sequencing</li><li>Mobile UX</li><li>iOS & Android</li><li>Trust & transparency</li><li>Visual design</li></ul></div></div>
   </header>
 
   <section class="cs-sec cs-shell" id="problem" aria-labelledby="h-problem">
-    <div class="cs-reveal"><p class="cs-sec-label">01 — Problem → solution</p><h2 class="cs-h2" id="h-problem">What was broken, and how I fixed it.</h2></div>
-    <ol class="pairs"><li class="pair cs-reveal" style="--i:0"><div class="pr"><small>Problem 01</small><p>No clear price, so the wait felt risky.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Solution</small><p>The fare is shown before confirming, while cancelling is still free.</p></div></li><li class="pair cs-reveal" style="--i:1"><div class="pr"><small>Problem 02</small><p>No way to see the car, so the price felt like a gamble.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Solution</small><p>A live map of nearby taxis, so the wait can be watched.</p></div></li><li class="pair cs-reveal" style="--i:2"><div class="pr"><small>Problem 03</small><p>A slow flow gave both doubts time to become a cancelled ride.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Solution</small><p>Location set once up front, then a short search-and-confirm flow.</p></div></li></ol>
+    <div class="cs-reveal"><p class="cs-sec-label">01 — Key decisions</p><h2 class="cs-h2" id="h-problem">The calls I made, and why.</h2></div>
+    <ol class="pairs"><li class="pair cs-reveal" style="--i:0"><div class="pr"><small>The problem</small><p>No clear price, so the wait felt risky.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 01</small><p>The fare is shown before confirming, while cancelling is still free.</p></div></li><li class="pair cs-reveal" style="--i:1"><div class="pr"><small>The problem</small><p>No way to see the car, so the price felt like a gamble.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 02</small><p>A live map of nearby taxis, so the wait can be watched.</p></div></li><li class="pair cs-reveal" style="--i:2"><div class="pr"><small>The problem</small><p>A slow flow gave both doubts time to become a cancelled ride.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 03</small><p>Location set once up front, then a short search-and-confirm flow.</p></div></li></ol>
   </section>
 
   <section class="cs-sec cs-shell" id="screens" aria-labelledby="h-screens">
@@ -75,7 +75,7 @@
       <ol class="cs-outcome-list"><li><span>01</span><p>Onboarding and location setup that makes the first screen useful.</p></li><li><span>02</span><p>A live map of nearby taxis, so the wait can be watched.</p></li><li><span>03</span><p>Destination search and booking with the fare shown before confirming.</p></li><li><span>04</span><p>Tour exploration for travellers.</p></li></ol></div>
     <div class="tradeoff cs-reveal"><small>The hard part</small><p>Three complaints, but not three features. Instead of bolting fixes on, the flow was re-sequenced so each answer arrives just before the doubt it settles.</p></div>
     <a class="next cs-reveal" href="banking_case_study.html">
-      <div><small>Next case study</small><b>Banking onboarding in three screens.</b><span class="go">Read QIIB banking <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+      <div><small>Next case study</small><b>Bank onboarding in three skippable screens.</b><span class="go">Read QIIB banking <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
       <img src="../assets/og-banking.jpg" alt="" width="1200" height="630" loading="lazy">
     </a>
   </section>
@@ -91,10 +91,10 @@
 
 <footer class="foot">
   <div class="cs-shell foot-in">
-    <div><h2>let’s <em>talk</em></h2><p>Open to full-time product design roles. Happy to walk through this project, or any of the others.</p></div>
+    <div><h2>let’s <em>talk</em></h2><p>Open to full-time product design roles, starting now.</p></div>
     <div class="acts">
-      <a class="btn btn-primary" href="mailto:dasrakhi303@gmail.com">dasrakhi303@gmail.com <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <a class="btn btn-outline" href="../assets/Rakhi_Das_UIUX_Designer_Resume.pdf" download>Download résumé</a>
+      <a class="btn btn-primary" href="mailto:dasrakhi303@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <p class="quiet">dasrakhi303@gmail.com · <a href="../assets/Rakhi_Das_UIUX_Designer_Resume.pdf" target="_blank">Résumé (PDF)</a></p>
     </div>
   </div>
   <div class="cs-shell foot-line"><span>© 2026 Rakhi Das</span><span><a href="https://www.linkedin.com/in/rakhi-das-183381158/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.behance.net/rakhidas1" target="_blank" rel="noopener">Behance ↗</a></span></div>

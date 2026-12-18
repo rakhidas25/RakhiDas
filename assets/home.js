@@ -177,16 +177,9 @@
   }, {passive: true});
 
   // ---------------------------------------------------------------- projects: filters
-  const projs = [...document.querySelectorAll('.proj')], status = document.getElementById('filterStatus');
-  document.querySelectorAll('.filters button').forEach(btn => btn.addEventListener('click', () => {
-    const f = btn.dataset.f;
-    document.querySelectorAll('.filters button').forEach(b => { const on = b === btn; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
-    let n = 0;
-    projs.forEach(pr => { const show = f === 'all' || pr.dataset.cat === f; pr.classList.toggle('hide', !show); if (show) { n++; pr.classList.remove('in'); requestAnimationFrame(() => pr.classList.add('in')); } });
-    if (status) status.textContent = `Showing ${n} project${n === 1 ? '' : 's'}`;
-  }));
+  const projs = [...document.querySelectorAll('.proj')];
 
-  // ---------------------------------------------------------------- projects: tilt, parallax, cursor bubble
+  // ---------------------------------------------------------------- projects: cursor bubble (screens stay flat)
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (fine && !reduce) {
     const bubble = document.createElement('div'); bubble.className = 'cursor'; bubble.setAttribute('aria-hidden', 'true'); document.body.appendChild(bubble);
@@ -194,24 +187,12 @@
     const follow = () => { bx += (tx - bx) * .22; by += (ty - by) * .22; bubble.style.left = bx + 'px'; bubble.style.top = by + 'px';
       if (Math.abs(tx - bx) + Math.abs(ty - by) > .5) bubbleRaf = requestAnimationFrame(follow); else bubbleRaf = 0; };
     projs.forEach(pr => {
-      const media = pr.querySelector('[data-tilt]'), img = media.querySelector('.stage') || media.querySelector('img');
-      const layers = [...media.querySelectorAll('.layer')];
-      layers.forEach(l => l.style.setProperty('--d', l.dataset.depth || 1));
       pr.addEventListener('pointerenter', e => {
         bubble.innerHTML = pr.querySelector('.proj-cta').innerHTML; bubble.classList.add('on');
         bx = tx = e.clientX; by = ty = e.clientY; follow();
       });
-      pr.addEventListener('pointermove', e => {
-        tx = e.clientX; ty = e.clientY; if (!bubbleRaf) bubbleRaf = requestAnimationFrame(follow);
-        const r = media.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width - .5, ny = (e.clientY - r.top) / r.height - .5;
-        img.style.setProperty('--ry', (nx * 7).toFixed(2) + 'deg'); img.style.setProperty('--rx', (-ny * 6).toFixed(2) + 'deg');
-        layers.forEach(l => { l.style.setProperty('--px', (nx * -14).toFixed(1)); l.style.setProperty('--py', (ny * -10).toFixed(1)); });
-      });
-      pr.addEventListener('pointerleave', () => {
-        bubble.classList.remove('on');
-        img.style.setProperty('--rx', '0deg'); img.style.setProperty('--ry', '0deg');
-        layers.forEach(l => { l.style.setProperty('--px', 0); l.style.setProperty('--py', 0); });
-      });
+      pr.addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; if (!bubbleRaf) bubbleRaf = requestAnimationFrame(follow); });
+      pr.addEventListener('pointerleave', () => bubble.classList.remove('on'));
     });
   }
 
