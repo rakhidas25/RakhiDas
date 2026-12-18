@@ -229,7 +229,7 @@
   // ---------------------------------------------------------------- reveal on scroll + count-up stats
   const countUp = el => {
     const end = +el.dataset.count; if (reduce) { el.textContent = end; return; }
-    const t0 = performance.now(), step = t => { const k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+    const t0 = performance.now(), step = t => { const k = Math.min(1, Math.max(0, (t - t0) / 900)); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
     el.textContent = 0; requestAnimationFrame(step);
   };
   const toReveal = [...document.querySelectorAll('.reveal')];
