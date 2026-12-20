@@ -8,7 +8,7 @@
   --glass:rgba(255,255,255,.72); --glass-line:rgba(255,255,255,.75);
   --pill-bg:rgba(16,20,27,.08); --pill-line:rgba(16,20,27,.14);
   --focus:#1F6FD1;
-  --serif:"Instrument Serif",Georgia,serif; --sans:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --mono:"Geist Mono","Courier New",monospace;
+  --serif:"Bricolage Grotesque",-apple-system,sans-serif; --sans:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --mono:"Geist Mono","Courier New",monospace;
   color-scheme:light;
 }
 :root[data-theme="dark"]{
@@ -433,3 +433,13 @@ footer a{border-bottom:1px solid var(--line)}
 /* section labels: pill only, no side rules */
 .label::before,.label::after{display:none}
 .label{justify-content:center}
+
+/* ---------- uxfolio-style type + grid ---------- */
+.intro h1,.card h3,.row h3,.work-title,.xp-title,.proj h3,.stats dd,.panel h3,.gal-head h2,.talk h2,.mw-t,.talk .open{font-weight:500;letter-spacing:-.035em}
+.intro h1{font-size:clamp(30px,3.4vw,48px);line-height:1.1;max-width:26ch}
+.work-title,.xp-title,.gal-head h2,.talk h2{font-size:clamp(30px,3.6vw,48px);line-height:1.08}
+.proj h3{line-height:1.1}
+.mw-t{font-size:clamp(18px,1.7vw,21px);letter-spacing:-.02em}
+.work-title em,.xp-title em,.gal-head h2 em,.talk h2 em,.intro h1 em{font-style:normal;color:var(--muted)}
+.proj .decision,.polaroid figcaption{font-style:normal}
+.paper::before{background-image:linear-gradient(var(--grid1) 1px,transparent 1px),linear-gradient(90deg,var(--grid1) 1px,transparent 1px);background-size:48px 48px}

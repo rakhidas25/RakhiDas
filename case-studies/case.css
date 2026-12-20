@@ -1,5 +1,5 @@
 /* Case-study pages — editorial system shared with the homepage.
-   Instrument Serif for display, Geist for reading, Geist Mono for labels. */
+   Bricolage Grotesque for display, Work Sans for reading, Geist Mono for labels. */
 :root{
   --ink:#10141B; --body:#202836; --muted:#5B6474; --faint:#6C655C;
   --bg:#FFFFFF; --surface:#F2F4F7; --line:#E2E4E8; --line-strong:#D3D6DC;
@@ -9,7 +9,7 @@
   --raised:rgba(20,40,80,.12) 0 8px 28px 0, rgba(10,20,40,.18) 0 10px 30px -8px;
   --pill-bg:rgba(16,20,27,.07); --pill-line:rgba(16,20,27,.14);
   --decision:#F4F1EA; --decision-line:#E6CF93; --accent:#1F6FD1; --focus:#1F6FD1;
-  --serif:"Instrument Serif",Georgia,serif; --sans:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --mono:"Geist Mono","Courier New",monospace;
+  --serif:"Bricolage Grotesque",-apple-system,sans-serif; --sans:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --mono:"Geist Mono","Courier New",monospace;
   --side:248px;
   color-scheme:light;
 }
@@ -375,3 +375,11 @@ ul,ol{list-style:none}
 
 .cs-keycall{margin:28px 0 8px;max-width:30ch;padding-left:18px;border-left:2px solid var(--ink);font:italic 400 clamp(22px,2.4vw,30px)/1.3 var(--serif);color:var(--ink)}
 .cs-keycall small{display:block;margin-bottom:10px;font:500 11px/1 var(--mono);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- uxfolio-style type + grid ---------- */
+.cs-hero-title,.cs-h2,.cs-outcome h2,.cs-end h2,.cs-h3,.foot h2,.next b,.f-title,.g-panel h3{font-weight:500;letter-spacing:-.035em}
+.cs-hero-title{line-height:1.06}
+.cs-h2,.cs-outcome h2,.cs-end h2{font-size:clamp(28px,3.6vw,46px);line-height:1.08}
+.cs-em,.cs-hero-title em,.cs-h2 em,.foot h2 em{font-style:normal;color:var(--muted)}
+.cs-keycall,.learned blockquote,.cs-learned-quote,.tradeoff p,.face p{font-style:normal;letter-spacing:-.02em}
+.cs-page::before{background-image:linear-gradient(var(--grid1) 1px,transparent 1px),linear-gradient(90deg,var(--grid1) 1px,transparent 1px);background-size:48px 48px}
