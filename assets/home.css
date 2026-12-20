@@ -444,3 +444,13 @@ footer a{border-bottom:1px solid var(--line)}
 .proj .decision,.polaroid figcaption{font-style:normal}
 .paper::before{background-image:linear-gradient(var(--grid1) 1px,transparent 1px),linear-gradient(90deg,var(--grid1) 1px,transparent 1px);background-size:48px 48px}
 .proj.feature .proj-txt{padding-right:32px}
+/* project cards: one per row, text and image side by side, image no wider than the text */
+.projects{grid-template-columns:1fr}
+@media (min-width:981px){
+  .proj,.proj.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:440px}
+  .proj .proj-txt,.proj.feature .proj-txt{padding:44px 36px 44px 44px;justify-content:center}
+  .proj .proj-cta,.proj.feature .proj-cta{margin-top:24px}
+  .proj:not(.feature) .proj-media{margin:0;padding:32px 32px 32px 0;display:flex;align-items:center}
+  .proj h3{font-size:clamp(32px,3vw,42px);max-width:17ch}
+}
+.nw{white-space:nowrap}
