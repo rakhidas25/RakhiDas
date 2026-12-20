@@ -430,3 +430,6 @@ footer a{border-bottom:1px solid var(--line)}
 .mw-row{border-bottom:0;border-radius:12px;padding:16px 14px}
 .mw-row:hover{padding-left:20px;background:color-mix(in srgb,var(--ink) 4%,transparent)}
 .mw-label{margin-left:14px}
+/* section labels: pill only, no side rules */
+.label::before,.label::after{display:none}
+.label{justify-content:center}
