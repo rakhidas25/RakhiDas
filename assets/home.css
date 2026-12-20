@@ -443,3 +443,4 @@ footer a{border-bottom:1px solid var(--line)}
 .work-title em,.xp-title em,.gal-head h2 em,.talk h2 em,.intro h1 em{font-style:normal;color:var(--muted)}
 .proj .decision,.polaroid figcaption{font-style:normal}
 .paper::before{background-image:linear-gradient(var(--grid1) 1px,transparent 1px),linear-gradient(90deg,var(--grid1) 1px,transparent 1px);background-size:48px 48px}
+.proj.feature .proj-txt{padding-right:32px}
