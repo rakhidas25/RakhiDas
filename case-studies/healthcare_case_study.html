@@ -33,9 +33,13 @@
   <p class="side-sub">Healthcare · Product design</p>
   <nav class="toc">
 <a href="#overview"><i>01</i>Overview</a>
-<a href="#problem"><i>02</i>Key decisions</a>
-<a href="#screens"><i>03</i>Key screens</a>
-<a href="#outcome"><i>04</i>Outcome</a>
+<a href="#context"><i>02</i>Context</a>
+<a href="#research"><i>03</i>Research</a>
+<a href="#before-after"><i>04</i>Before → after</a>
+<a href="#process"><i>05</i>Process</a>
+<a href="#problem"><i>06</i>Key decisions</a>
+<a href="#screens"><i>07</i>Final screens</a>
+<a href="#outcome"><i>08</i>Outcome</a>
   </nav>
   <div class="side-foot">
     <a href="yoga_case_study.html">Next: YogaEase →</a>
@@ -53,28 +57,154 @@
       <p class="cs-kicker cs-reveal">Healthcare · Product design</p>
       <h1 class="cs-hero-title cs-reveal">One shared record, <span class="cs-em">from booking to report</span>.</h1>
       <p class="cs-hero-sub cs-reveal">A diagnostic platform that puts patients, front-desk staff, admins and home-collection teams on one shared record, across five products.</p>
-      <div class="cs-hero-actions cs-reveal"><a class="btn btn-primary" href="#screens">See the screens <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><span class="read">2 min read</span></div>
+      <div class="cs-hero-actions cs-reveal"><a class="btn btn-primary" href="#before-after">See before → after <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><span class="read">6 min read</span></div>
     </div>
     <figure class="hero-media cs-reveal"><div class="stack" role="img" aria-label="The healthcare product suite: the bookings dashboard in a browser, with the patient app on a phone in front"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>clinic.dashboard / bookings</span></div><img src="../public/Healthcare/banner/dash.png" alt="" width="1700" height="816" fetchpriority="high" decoding="async"></div><picture><source srcset="../public/Healthcare/banner/phone-app.webp" type="image/webp"><img class="float" src="../public/Healthcare/banner/phone-app.png" alt="" width="319" height="658" loading="lazy" decoding="async"></picture></div></figure>
     <dl class="cs-meta cs-reveal"><div><dt>Role</dt><dd>Sole UI/UX designer</dd></div><div><dt>Timeline</dt><dd>Mar – Jul 2025</dd></div><div><dt>Platform</dt><dd>Web + mobile · 5 products</dd></div><div><dt>I did</dt><dd>Research · UX · UI · Prototyping</dd></div></dl>
     <div class="hero-tags cs-reveal"><div><span>Skills</span><ul class="skills" aria-label="Skills shown"><li>User research</li><li>Workflow mapping</li><li>B2B dashboards</li><li>Mobile apps</li><li>Design systems</li></ul></div></div>
   </header>
 
+  <section class="cs-sec cs-shell" id="context" aria-labelledby="h-context">
+    <div class="cs-reveal"><p class="cs-sec-label">01 — Context</p><h2 class="cs-h2" id="h-context">Many people, several systems, and no shared view of a test.</h2></div>
+    <div class="ctx cs-reveal">
+      <p class="ctx-lead">A diagnostics chain ran its service across disconnected touchpoints. Patients struggled to book tests and chase reports. Inside, the same journey was stitched together by hand across the front desk, admin and home collection, which is where the delays, errors and phone calls came from.</p>
+      <p class="ctx-lead">Because no single screen was the problem, this became a redesign of the whole ecosystem: five products that had to work as one.</p>
+    </div>
+    <ul class="roles">
+      <li class="cs-reveal" style="--i:0"><small>Patient</small><b>Books a test, then waits without status and chases the report.</b><span>Mobile · in passing</span></li>
+      <li class="cs-reveal" style="--i:1"><small>Front desk</small><b>Registers patients and manages tests and appointments by hand.</b><span>Desktop · all day, with a queue</span></li>
+      <li class="cs-reveal" style="--i:2"><small>Admin</small><b>Oversees staff, reports and operations with no single control surface.</b><span>Desktop · comparing and deciding</span></li>
+      <li class="cs-reveal" style="--i:3"><small>Home collector</small><b>Runs sample collection with no task list, route or line back to the system.</b><span>Mobile · one-handed, outdoors</span></li>
+    </ul>
+  </section>
+
+  <section class="cs-sec cs-shell" id="research" aria-labelledby="h-research">
+    <div class="cs-reveal"><p class="cs-sec-label">02 — Research</p><h2 class="cs-h2" id="h-research">I followed the work, not the screens.</h2></div>
+    <p class="cs-intro cs-reveal">Contextual inquiry with the teams running the service, UX research across the roles, and a full map of the existing workflow. Three findings shaped every decision after.</p>
+    <ol class="insights">
+      <li class="ins cs-reveal" style="--i:0"><div class="ins-k"><i>01</i><small>Contextual inquiry</small></div><div><h3>Patients weren’t confused by the booking form. They were confused by the silence after it.</h3><p>Booking was convoluted, but the sharper problem came after: no updates between booking and result, and reports that were hard to reach. With no visible state, patients phoned the desk.</p><p class="ins-so"><small>So</small>Make status the spine of the patient app, with the report reachable from the same place.</p></div></li>
+      <li class="ins cs-reveal" style="--i:1"><div class="ins-k"><i>02</i><small>Workflow mapping</small></div><div><h3>The front desk was absorbing the system’s complexity by hand.</h3><p>Routine tasks took several steps, and the same patient details were re-keyed more than once. The re-entry wasn’t carelessness: the interface asked for it, and that is where errors and queue time came from.</p><p class="ins-so"><small>So</small>One quick registration path, with tests and appointments on the same screen as the record.</p></div></li>
+      <li class="ins cs-reveal" style="--i:2"><div class="ins-k"><i>03</i><small>Research across roles</small></div><div><h3>Every role could see its own step. No role could see the operation.</h3><p>Admins had no central control. Home collectors worked without an assigned list or planned route, and had no way to report back. Coordination happened over phone calls.</p><p class="ins-so"><small>So</small>Design one connected system, not five apps: every role reads and writes the same record.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="cs-sec cs-shell" id="before-after" aria-labelledby="h-ba">
+    <div class="cs-reveal"><p class="cs-sec-label">03 — Before → after</p><h2 class="cs-h2" id="h-ba">What was broken, and what replaced it.</h2></div>
+    <p class="ba-note cs-reveal">The “before” screens are simplified recreations of the old workflow, drawn to show the problems found in research. They are not screenshots of the client’s system. The “after” screens are the shipped designs.</p>
+
+    <article class="ba cs-reveal">
+      <header class="ba-head"><small>01 · Front desk</small><h3>From re-keying a patient on every tab to one record.</h3></header>
+      <div class="ba-grid">
+        <figure class="ba-col before">
+          <figcaption><span class="tag bad">Before</span>Separate screens, same details typed again</figcaption>
+          <div class="shot" style="aspect-ratio:1016/539"><div class="legacy lg-desk" aria-hidden="true">
+            <div class="lg-title">LabDesk 2.3 — Patient Registration</div>
+            <div class="lg-tabs"><span class="on">Patient Master</span><span>Test Entry</span><span>Appointment</span><span>Billing</span><span class="mk bad">2</span></div>
+            <div class="lg-body">
+              <div class="lg-form"><label>Patient name<i>Rishav Mukherjee</i></label><label>Mobile<i>98765 43210</i></label></div>
+              <div class="lg-sub"><span class="mk bad">1</span><b>Test Entry</b><label>Patient name<i class="dup">Rishav Mukherjee</i></label><label>Mobile<i class="dup">98765 43210</i></label></div>
+              <div class="lg-row"><span>Test status:</span><em>— not available —</em><span class="mk bad">3</span></div>
+              <div class="lg-btns"><span>Save</span><span>Next tab ›</span></div>
+            </div>
+          </div></div>
+          <ol class="ba-list bad"><li>The same name and mobile are typed again for each test.</li><li>Tests, appointments and billing live on separate tabs.</li><li>No status: the desk can’t tell a patient where their test is.</li></ol>
+        </figure>
+        <figure class="ba-col after">
+          <figcaption><span class="tag good">After</span>One record, everything on it</figcaption>
+          <div class="shot" style="aspect-ratio:1016/539"><picture><source srcset="../public/Healthcare/Frame%201000005296.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005296.png" alt="Redesigned front-desk portal: a patient record with family members as tabs, booking and test history in the same view, and an add-member side panel" width="1016" height="539" decoding="async"></picture>
+          <span class="mk good" style="--x:85%;--y:21%">1</span><span class="mk good" style="--x:37%;--y:57%">2</span><span class="mk good" style="--x:55%;--y:46%">3</span></div>
+          <ol class="ba-list good"><li>Register once, in a side panel; family members join the same account.</li><li>Booking starts from the patient record — no tab switching.</li><li>Test history and status sit beside the record.</li></ol>
+        </figure>
+      </div>
+    </article>
+
+    <article class="ba cs-reveal">
+      <header class="ba-head"><small>02 · Patient app</small><h3>From “we will call you” to a test you can follow.</h3></header>
+      <div class="ba-grid">
+        <figure class="ba-col before">
+          <figcaption><span class="tag bad">Before</span>A request goes in, then silence</figcaption>
+          <div class="shot" style="aspect-ratio:493/650"><div class="legacy lg-phone" aria-hidden="true">
+            <div class="lg-ptop">Book a Test</div>
+            <div class="lg-pbody">
+              <div class="lg-ok">✓ Request submitted</div>
+              <div class="lg-card"><span class="mk bad">1</span><b>Appointment</b><em>Our team will call you to confirm the date and time.</em></div>
+              <div class="lg-card"><span class="mk bad">2</span><b>Track my test</b><em>Not available</em></div>
+              <div class="lg-card"><span class="mk bad">3</span><b>My reports</b><em>Sent by email within 2–3 days.</em></div>
+              <div class="lg-card"><b>Need help?</b><em>Call the centre</em></div>
+            </div>
+          </div></div>
+          <ol class="ba-list bad"><li>No slot confirmed — the patient waits for a call.</li><li>No status between booking and result.</li><li>Reports arrive by email, outside the app.</li></ol>
+        </figure>
+        <figure class="ba-col after">
+          <figcaption><span class="tag good">After</span>Status and report in one place</figcaption>
+          <div class="shot" style="aspect-ratio:493/650"><picture><source srcset="../public/Healthcare/app1.webp" type="image/webp"><img src="../public/Healthcare/app1.png" alt="Redesigned patient app: test search and quick actions including Download Reports, the upcoming appointment on the home screen, and doctor slots shown at booking" width="493" height="650" decoding="async"></picture>
+          <span class="mk good" style="--x:71%;--y:76%">1</span><span class="mk good" style="--x:26%;--y:53%">2</span><span class="mk good" style="--x:32%;--y:25%">3</span></div>
+          <ol class="ba-list good"><li>Available slots are shown while booking, so it’s confirmed on the spot.</li><li>The upcoming appointment sits on the home screen.</li><li>Download Reports is a quick action, one tap from home.</li></ol>
+        </figure>
+      </div>
+    </article>
+
+    <article class="ba cs-reveal">
+      <header class="ba-head"><small>03 · Home collector</small><h3>From a forwarded list of addresses to assigned tasks.</h3></header>
+      <div class="ba-grid">
+        <figure class="ba-col before">
+          <figcaption><span class="tag bad">Before</span>A message, a phone and guesswork</figcaption>
+          <div class="shot" style="aspect-ratio:1016/650"><div class="legacy lg-phone lg-chat" aria-hidden="true">
+            <div class="lg-ptop">Lab Ops Group</div>
+            <div class="lg-pbody">
+              <div class="lg-msg"><span class="mk bad">1</span>Today pickups:<br>1. Kunal — Sector V<br>2. Rishav — Newtown<br>3. Piyali — Salt Lake<br>4. ?? — call desk</div>
+              <div class="lg-msg"><span class="mk bad">2</span>Fasting for Rishav? Which tubes?</div>
+              <div class="lg-msg me">Call desk, not sure</div>
+              <div class="lg-msg"><span class="mk bad">3</span>Done with Kunal. Pls update sheet.</div>
+            </div>
+          </div></div>
+          <ol class="ba-list bad"><li>An unordered list — the collector works out the route.</li><li>Missing details mean a call to the desk mid-visit.</li><li>No way to mark a sample collected in the system.</li></ol>
+        </figure>
+        <figure class="ba-col after">
+          <figcaption><span class="tag good">After</span>Each task knows its own details</figcaption>
+          <div class="shot" style="aspect-ratio:1016/650"><picture><source srcset="../public/Healthcare/Frame%201000005307.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005307.png" alt="Redesigned home-collector app: pending collections in order, order details with directions, sample and fasting info, and payment collection" width="1016" height="650" decoding="async"></picture>
+          <span class="mk good" style="--x:4%;--y:50%">1</span><span class="mk good" style="--x:83%;--y:40%">2</span><span class="mk good" style="--x:22%;--y:22%">3</span></div>
+          <ol class="ba-list good"><li>Pending collections come assigned and in order.</li><li>Samples, fasting and timing are on the task, with directions.</li><li>Pending, completed and submitted counts update back to the desk.</li></ol>
+        </figure>
+      </div>
+    </article>
+  </section>
+
+  <section class="cs-sec cs-shell" id="process" aria-labelledby="h-process">
+    <div class="cs-reveal"><p class="cs-sec-label">04 — Process</p><h2 class="cs-h2" id="h-process">Structure first, screens second.</h2></div>
+    <p class="cs-intro cs-reveal">Five products at once is a way to get five products wrong. I mapped the whole journey at low fidelity, validated it with the people who run the service, and only then designed each role’s interface on a shape everyone had agreed.</p>
+    <ol class="phases cs-reveal">
+      <li><i>01</i><b>Discover</b><span>Contextual inquiry, UX research and mapping the existing workflow.</span></li>
+      <li><i>02</i><b>Define</b><span>Documented findings and prioritised the journey, so the MVP had a defensible scope.</span></li>
+      <li><i>03</i><b>Ideate</b><span>Lo-fi directions first, then high-fidelity prototypes.</span></li>
+      <li><i>04</i><b>Implement</b><span>Tested feasibility with the teams on the floor before release.</span></li>
+    </ol>
+    <figure class="proc-fig cs-reveal"><button class="zoom" type="button" data-full="../public/Healthcare/image%20212.png" aria-label="Enlarge: the working route from studying the current system to launch, with validation feeding back into concepts"><picture><source srcset="../public/Healthcare/image%20212.webp" type="image/webp"><img src="../public/Healthcare/image%20212.png" alt="The working route from studying the current system to launch, with validation feeding back into concepts" width="1006" height="572" loading="lazy" decoding="async"></picture></button><figcaption>The dashed return path is the point: validation fed back into concepts instead of ending at handoff.</figcaption></figure>
+  </section>
+
   <section class="cs-sec cs-shell" id="problem" aria-labelledby="h-problem">
-    <div class="cs-reveal"><p class="cs-sec-label">01 — Key decisions</p><h2 class="cs-h2" id="h-problem">The calls I made, and why.</h2></div>
+    <div class="cs-reveal"><p class="cs-sec-label">05 — Key decisions</p><h2 class="cs-h2" id="h-problem">The calls I made, and why.</h2></div>
     <blockquote class="cs-keycall cs-reveal"><small>The call that shaped it</small>Held off on screens until the workflow underneath was agreed with every team.</blockquote>
-    <ol class="pairs"><li class="pair cs-reveal" style="--i:0"><div class="pr"><small>The problem</small><p>Information was scattered across systems, so no one saw the full picture of a test.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 01</small><p>One shared record that all five products read and write.</p></div></li><li class="pair cs-reveal" style="--i:1"><div class="pr"><small>The problem</small><p>The front desk re-keyed the same patient details between roles.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 02</small><p>One quick registration path, with tests and appointments on a single screen.</p></div></li><li class="pair cs-reveal" style="--i:2"><div class="pr"><small>The problem</small><p>Patients and staff couldn’t see where a test was.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 03</small><p>One visible status from booking through collection to report, for everyone.</p></div></li></ol>
+    <ol class="decs">
+      <li class="dec cs-reveal" style="--i:0"><small>Decision 01</small><h3>One shared record, not five apps.</h3><p class="dec-alt"><b>Instead of</b> designing each role’s product on its own.</p><p><b>Because</b> every role was locally fine and globally blind. A shared record and one status vocabulary are what let a patient, the desk and a collector look at the same test.</p></li>
+      <li class="dec cs-reveal" style="--i:1"><small>Decision 02</small><h3>Dense tables for the desk and admin.</h3><p class="dec-alt"><b>Instead of</b> the card layouts used on the patient side.</p><p><b>Because</b> these are all-day operational tools serving a queue. Scanning beats scrolling, and every hidden column costs steps per patient.</p></li>
+      <li class="dec cs-reveal" style="--i:2"><small>Decision 03</small><h3>Status is never colour alone.</h3><p class="dec-alt"><b>Instead of</b> a red / amber / green pill.</p><p><b>Because</b> a misread status in diagnostics has real consequences, and about one in twelve men can’t separate red from green. Every state carries a label.</p></li>
+    </ol>
   </section>
 
   <section class="cs-sec cs-shell" id="screens" aria-labelledby="h-screens">
-    <div class="cs-reveal"><p class="cs-sec-label">02 — Key screens</p><h2 class="cs-h2" id="h-screens">The design.</h2></div>
-    <div class="cs-reveal"><div class="gallery" data-tabs><div class="g-tabs" role="tablist" aria-label="Screens"><button role="tab" id="gt-0" aria-controls="gp-0" aria-selected="true"><i>01</i>Patient app</button><button role="tab" id="gt-1" aria-controls="gp-1" aria-selected="false" tabindex="-1"><i>02</i>Front desk</button><button role="tab" id="gt-2" aria-controls="gp-2" aria-selected="false" tabindex="-1"><i>03</i>Admin</button><button role="tab" id="gt-3" aria-controls="gp-3" aria-selected="false" tabindex="-1"><i>04</i>Home collector</button></div><div class="g-panel" role="tabpanel" id="gp-0" aria-labelledby="gt-0"><button class="zoom" type="button" data-full="../public/Healthcare/app1.png" aria-label="Enlarge: Patient app home with test search, quick actions and upcoming appointments, beside the doctor listing"><picture><source srcset="../public/Healthcare/app1.webp" type="image/webp"><img src="../public/Healthcare/app1.png" alt="Patient app home with test search, quick actions and upcoming appointments, beside the doctor listing" width="493" height="650" loading="lazy" decoding="async"></picture></button><div><h3>Patient app</h3><ol class="callouts"><li>Search and quick actions sit above the fold.</li><li>Upcoming appointments are on the home screen, so status needs no navigation.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-1" aria-labelledby="gt-1" hidden><button class="zoom" type="button" data-full="../public/Healthcare/Frame%201000005296.png" aria-label="Enlarge: Front-desk portal with patient records next to booking and test management"><picture><source srcset="../public/Healthcare/Frame%201000005296.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005296.png" alt="Front-desk portal with patient records next to booking and test management" width="1016" height="539" loading="lazy" decoding="async"></picture></button><div><h3>Front desk</h3><ol class="callouts"><li>Patient record and booking actions share one view — no context switch.</li><li>A dense table, because scanning beats scrolling in an all-day tool.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-2" aria-labelledby="gt-2" hidden><button class="zoom" type="button" data-full="../public/Healthcare/Frame%201000005302.png" aria-label="Enlarge: Admin dashboard with control over users, reports and analytics"><picture><source srcset="../public/Healthcare/Frame%201000005302.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005302.png" alt="Admin dashboard with control over users, reports and analytics" width="1016" height="539" loading="lazy" decoding="async"></picture></button><div><h3>Admin</h3><ol class="callouts"><li>Overview metrics lead, so the state of the operation is read first.</li><li>Charts sit beside the records they summarise.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-3" aria-labelledby="gt-3" hidden><button class="zoom" type="button" data-full="../public/Healthcare/Frame%201000005307.png" aria-label="Enlarge: Home collector app with assigned tasks and an optimised collection route"><picture><source srcset="../public/Healthcare/Frame%201000005307.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005307.png" alt="Home collector app with assigned tasks and an optimised collection route" width="1016" height="650" loading="lazy" decoding="async"></picture></button><div><h3>Home collector</h3><ol class="callouts"><li>Each task carries its own visit details.</li><li>The visit order is given, not worked out by the collector.</li></ol></div></div></div></div>
+    <div class="cs-reveal"><p class="cs-sec-label">06 — Final screens</p><h2 class="cs-h2" id="h-screens">Five interfaces, designed as one system.</h2></div>
+    <p class="cs-intro cs-reveal">One record, one status vocabulary and one component set. Each role gets the amount of it their work needs: dense on the desktop tools, one task at a time on the phones.</p>
+<div class="cs-reveal"><div class="gallery" data-tabs><div class="g-tabs" role="tablist" aria-label="Screens"><button role="tab" id="gt-0" aria-controls="gp-0" aria-selected="true"><i>01</i>Patient app</button><button role="tab" id="gt-1" aria-controls="gp-1" aria-selected="false" tabindex="-1"><i>02</i>Front desk</button><button role="tab" id="gt-2" aria-controls="gp-2" aria-selected="false" tabindex="-1"><i>03</i>Admin</button><button role="tab" id="gt-3" aria-controls="gp-3" aria-selected="false" tabindex="-1"><i>04</i>Home collector</button></div><div class="g-panel" role="tabpanel" id="gp-0" aria-labelledby="gt-0"><button class="zoom" type="button" data-full="../public/Healthcare/app1.png" aria-label="Enlarge: Patient app home with test search, quick actions and upcoming appointments, beside the doctor listing"><picture><source srcset="../public/Healthcare/app1.webp" type="image/webp"><img src="../public/Healthcare/app1.png" alt="Patient app home with test search, quick actions and upcoming appointments, beside the doctor listing" width="493" height="650" loading="lazy" decoding="async"></picture></button><div><h3>Patient app</h3><ol class="callouts"><li>Search and quick actions sit above the fold.</li><li>Upcoming appointments are on the home screen, so status needs no navigation.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-1" aria-labelledby="gt-1" hidden><button class="zoom" type="button" data-full="../public/Healthcare/Frame%201000005296.png" aria-label="Enlarge: Front-desk portal with patient records next to booking and test management"><picture><source srcset="../public/Healthcare/Frame%201000005296.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005296.png" alt="Front-desk portal with patient records next to booking and test management" width="1016" height="539" loading="lazy" decoding="async"></picture></button><div><h3>Front desk</h3><ol class="callouts"><li>Patient record and booking actions share one view — no context switch.</li><li>A dense table, because scanning beats scrolling in an all-day tool.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-2" aria-labelledby="gt-2" hidden><button class="zoom" type="button" data-full="../public/Healthcare/Frame%201000005302.png" aria-label="Enlarge: Admin dashboard with control over users, reports and analytics"><picture><source srcset="../public/Healthcare/Frame%201000005302.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005302.png" alt="Admin dashboard with control over users, reports and analytics" width="1016" height="539" loading="lazy" decoding="async"></picture></button><div><h3>Admin</h3><ol class="callouts"><li>Overview metrics lead, so the state of the operation is read first.</li><li>Charts sit beside the records they summarise.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-3" aria-labelledby="gt-3" hidden><button class="zoom" type="button" data-full="../public/Healthcare/Frame%201000005307.png" aria-label="Enlarge: Home collector app with assigned tasks and an optimised collection route"><picture><source srcset="../public/Healthcare/Frame%201000005307.webp" type="image/webp"><img src="../public/Healthcare/Frame%201000005307.png" alt="Home collector app with assigned tasks and an optimised collection route" width="1016" height="650" loading="lazy" decoding="async"></picture></button><div><h3>Home collector</h3><ol class="callouts"><li>Each task carries its own visit details.</li><li>The visit order is given, not worked out by the collector.</li></ol></div></div></div></div>
   </section>
 
   <section class="cs-sec cs-shell" id="outcome" aria-labelledby="h-outcome">
-    <div class="cs-outcome cs-reveal"><p class="cs-sec-label">03 — Outcome</p><h2 id="h-outcome">A unified diagnostic ecosystem.</h2>
-      <ol class="cs-outcome-list"><li><span>01</span><p>One connected system serving all five kinds of user.</p></li><li><span>02</span><p>Less manual work, and fewer errors from re-entering data.</p></li><li><span>03</span><p>A test patients can follow from booking to report.</p></li><li><span>04</span><p>A design system that scales across web and mobile.</p></li></ol></div>
-    <div class="tradeoff cs-reveal"><small>The hard part</small><p>Five roles each had a confident opinion about their own screen. The hard call was holding off on screens until the shared workflow underneath was settled — and testing feasibility with the teams on the floor before release.</p></div>
+    <div class="cs-outcome cs-reveal"><p class="cs-sec-label">07 — Outcome</p><h2 id="h-outcome">A unified diagnostic ecosystem.</h2>
+      <ol class="cs-outcome-list"><li><span>01</span><p>One connected system serving every role, from patient to collector.</p></li><li><span>02</span><p>Registration collapsed to one path, designed to remove re-keying.</p></li><li><span>03</span><p>A test patients can follow from booking to report.</p></li><li><span>04</span><p>A shared design system across web and mobile.</p></li></ol></div>
+    <div class="reflect">
+      <div class="tradeoff cs-reveal"><small>The hard part</small><p>Five roles each had a confident opinion about their own screen. The hard call was holding off on screens until the shared workflow underneath was settled.</p></div>
+      <div class="tradeoff cs-reveal"><small>What I learned</small><p>Reducing complexity isn’t about removing information. It’s about giving the right information, at the right time, to the right person.</p></div>
+    </div>
     <a class="next cs-reveal" href="yoga_case_study.html">
       <div><small>Next case study</small><b>Five wellness apps, folded into one routine.</b><span class="go">Read YogaEase <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
       <img src="../assets/og-yoga.jpg" alt="" width="1200" height="630" loading="lazy">
