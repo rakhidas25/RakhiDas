@@ -463,3 +463,11 @@ footer a{border-bottom:1px solid var(--line)}
   .proj::after{content:"";position:absolute;inset:0;border-radius:inherit;background:#000;opacity:var(--dim,0);pointer-events:none}
   .proj:hover{transform:none}
 }
+
+/* envelope: seal sits on the flap tip, address on the front */
+.envelope .seal{position:absolute;top:110px;z-index:1}
+.envelope .addr{display:flex;flex-direction:column;gap:4px;width:100%;font:italic 400 18px/1.2 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.envelope .addr small{font:500 10px/1 var(--mono);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:rgba(42,38,34,.55)}
+.envelope:hover .seal{transform:translate(-50%,-50%) scale(1.06)}
+@media (max-width:980px){.envelope::before{height:78px}.envelope .seal{top:78px;width:38px;height:38px;font-size:19px}.envelope .addr{font-size:15.5px}}
+@media (max-width:380px){.envelope::before{height:70px}.envelope .seal{top:70px}.envelope .addr{font-size:13.5px}}
