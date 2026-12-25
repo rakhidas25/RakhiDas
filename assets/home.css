@@ -474,7 +474,5 @@ footer a{border-bottom:1px solid var(--line)}
 
 /* hero headline: the "complex" part is flagged like a typo, the "clear" part is highlighted */
 .intro h1 .ty-mess{color:var(--muted);text-decoration:underline wavy rgba(217,48,37,.75);text-decoration-thickness:2px;text-underline-offset:.18em;text-decoration-skip-ink:none}
-.intro h1 .ty-clean{font-weight:700;padding:0 .05em;-webkit-box-decoration-break:clone;box-decoration-break:clone;
-  background:linear-gradient(transparent 62%,rgba(31,111,209,.24) 62%,rgba(31,111,209,.24) 92%,transparent 92%)}
+.intro h1 .ty-clean{font-weight:700}
 :root[data-theme="dark"] .intro h1 .ty-mess{text-decoration-color:rgba(255,120,105,.85)}
-:root[data-theme="dark"] .intro h1 .ty-clean{background:linear-gradient(transparent 62%,rgba(110,160,255,.42) 62%,rgba(110,160,255,.42) 92%,transparent 92%)}
