@@ -485,3 +485,7 @@ ul,ol{list-style:none}
   .ba-grid{grid-template-columns:1fr}.reflect{grid-template-columns:1fr}.roles{grid-template-columns:1fr}.phases{grid-template-columns:1fr}
 }
 .legacy .lg-card,.legacy .lg-msg,.legacy .lg-row{padding-right:1.8em}
+
+/* breathing room between the next-case-study card and the footer */
+.cs-page>.cs-sec:last-child{padding-bottom:clamp(72px,8vw,112px)}
+.next>img{align-self:center;aspect-ratio:1200/630;object-fit:cover}
