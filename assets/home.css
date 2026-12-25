@@ -476,3 +476,7 @@ footer a{border-bottom:1px solid var(--line)}
 .intro h1 .ty-mess{color:var(--muted);text-decoration:underline wavy rgba(217,48,37,.75);text-decoration-thickness:2px;text-underline-offset:.18em;text-decoration-skip-ink:none}
 .intro h1 .ty-clean{font-weight:700}
 :root[data-theme="dark"] .intro h1 .ty-mess{text-decoration-color:rgba(255,120,105,.85)}
+
+/* envelope seal: Gmail mark on a white disc */
+.envelope .seal.gm{background:#fff;box-shadow:0 0 0 1px rgba(42,38,34,.08),0 4px 10px rgba(42,24,16,.22)}
+.envelope .seal.gm svg{width:58%;height:auto;display:block}
