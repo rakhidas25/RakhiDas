@@ -454,3 +454,12 @@ footer a{border-bottom:1px solid var(--line)}
   .proj h3{font-size:clamp(32px,3vw,42px);max-width:17ch}
 }
 .nw{white-space:nowrap}
+
+/* stacking project cards on scroll (desktop only) */
+@media (min-width:981px) and (min-height:640px) and (prefers-reduced-motion:no-preference){
+  .projects{gap:40px}
+  .proj{position:sticky;top:calc(88px + var(--i,0) * 18px);transform-origin:50% 0;scale:var(--sc,1);
+    box-shadow:var(--card-ring),rgba(10,15,25,.18) 0 -18px 40px -24px}
+  .proj::after{content:"";position:absolute;inset:0;border-radius:inherit;background:#000;opacity:var(--dim,0);pointer-events:none}
+  .proj:hover{transform:none}
+}

@@ -179,6 +179,18 @@
   // ---------------------------------------------------------------- projects: filters
   const projs = [...document.querySelectorAll('.proj')];
 
+  // ---------------------------------------------------------------- projects: stacking cards on scroll
+  const stackMQ = matchMedia('(min-width:981px) and (min-height:640px) and (prefers-reduced-motion:no-preference)');
+  projs.forEach((pr, i) => pr.style.setProperty('--i', i));
+  let stackRaf = 0;
+  const stack = () => { stackRaf = 0; projs.forEach((pr, i) => { const next = projs[i + 1];
+    if (!stackMQ.matches || !next) { pr.style.removeProperty('--sc'); pr.style.removeProperty('--dim'); return; }
+    const a = pr.getBoundingClientRect(), b = next.getBoundingClientRect();
+    const k = Math.min(1, Math.max(0, 1 - (b.top - a.top) / a.height));
+    pr.style.setProperty('--sc', (1 - .06 * k).toFixed(4)); pr.style.setProperty('--dim', (.2 * k).toFixed(3)); }); };
+  const queueStack = () => { if (!stackRaf) stackRaf = requestAnimationFrame(stack); };
+  addEventListener('scroll', queueStack, {passive: true}); addEventListener('resize', queueStack); stackMQ.addEventListener?.('change', queueStack); stack();
+
   // ---------------------------------------------------------------- projects: cursor bubble (screens stay flat)
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (fine && !reduce) {
