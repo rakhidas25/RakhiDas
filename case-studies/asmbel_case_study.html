@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Asmbel technician app · Case study · Rakhi Das</title>
+<meta name="description" content="A UX refresh of Asmbel's technician app: jobs, claims, diagnosis uploads and invoices in one phone-first flow for technicians on site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310141B'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' fill='%23fff' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://rakhidas25.github.io/RakhiDas/case-studies/asmbel_case_study.html">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rakhi Das">
+<meta property="og:title" content="Every job, handled from the phone. — Asmbel technician app case study">
+<meta property="og:description" content="A UX refresh of Asmbel's technician app: jobs, claims, diagnosis uploads and invoices in one phone-first flow.">
+<meta property="og:url" content="https://rakhidas25.github.io/RakhiDas/case-studies/asmbel_case_study.html">
+<meta property="og:image" content="https://rakhidas25.github.io/RakhiDas/assets/og-asmbel.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Every job, handled from the phone. — Asmbel technician app">
+<meta name="twitter:image" content="https://rakhidas25.github.io/RakhiDas/assets/og-asmbel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&display=swap">
+<link rel="stylesheet" href="ta.css">
+<script>try{var t=localStorage.getItem('rk-theme');var h=new Date().getHours();document.documentElement.dataset.theme=t||(h>=6&&h<18?'light':'dark')}catch(e){}document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<aside class="ta-side" id="side" aria-label="Case study sections">
+  <a class="ta-logo" href="../index.html#work"><b>R</b>Rakhi Das</a>
+  <p class="ta-menu-label">Case study</p>
+  <nav class="ta-nav" id="toc">
+    <a href="#overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Overview</a>
+    <a href="#problem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>Problem</a>
+    <a href="#users"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>The technician</a>
+    <a href="#flow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/></svg>Flow map</a>
+    <a href="#principles"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.8z"/></svg>Principles</a>
+    <a href="#screens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Key screens</a>
+    <a href="#iteration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/></svg>Iteration</a>
+    <a href="#system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="4"/><circle cx="16" cy="8" r="4"/><circle cx="12" cy="15" r="4"/></svg>Design system</a>
+    <a href="#reflection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v14H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12"/></svg>Reflection</a>
+  </nav>
+  <div class="ta-side-foot">
+    <div class="ta-promo">
+      <h4>Next case study</h4>
+      <p>Healthcare platform: one record from booking to report.</p>
+      <a href="healthcare_case_study.html">Read next →</a>
+      <a class="alt" href="mailto:dasrakhi303@gmail.com">dasrakhi303@gmail.com</a>
+    </div>
+  </div>
+</aside>
+<div class="ta-scrim" aria-hidden="true"></div>
+
+<div class="ta-main">
+  <header class="ta-head">
+    <button class="ta-iconbtn ta-menu-btn" id="menuBtn" aria-controls="side" aria-expanded="false" aria-label="Open sections"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <div class="ta-crumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><a class="c-home" href="../index.html#work">Work</a><span class="c-home" aria-hidden="true">/</span><b>Asmbel technician app</b></div>
+    <div class="ta-head-r">
+      <button class="ta-iconbtn ta-theme" id="themeBtn" aria-label="Switch theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+      <a class="ta-user" href="../index.html#about"><img src="../assets/portrait.webp" alt="" width="44" height="44"><span>Rakhi Das</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="ta-content">
+
+    <!-- overview -->
+    <section id="overview" class="card hero rv" aria-labelledby="h-title">
+      <div class="hero-txt">
+        <div class="hero-badges"><span class="badge">Field service</span><span class="badge gray">Mobile app</span><span class="badge ok">UX refresh</span></div>
+        <h1 id="h-title">Every job, <span>handled from the phone.</span></h1>
+        <p class="lead">Asmbel connects appliance-repair technicians with warranty claims. I redesigned the technician app so a job can go from new request to closed claim and invoice without leaving the phone.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#screens">See key screens <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <a class="btn btn-ghost" href="#flow">View the flow map</a>
+        </div>
+        <dl class="meta">
+          <div><dt>Role</dt><dd>UI/UX designer</dd></div>
+          <div><dt>Company</dt><dd>Sundew Solutions</dd></div>
+          <div><dt>Platform</dt><dd>Mobile app (iOS &amp; Android)</dd></div>
+          <div><dt>Scope</dt><dd>23-screen flow + visual direction</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art" role="img" aria-label="The Asmbel technician app: the blue Technician Portal splash screen and the home dashboard showing today's jobs">
+        <div class="ph p1"><img src="../public/Asmbel/splash.webp" alt="" width="390" height="844" fetchpriority="high"></div>
+        <div class="ph p2"><img src="../public/Asmbel/dashboard.webp" alt="" width="390" height="844"></div>
+      </div>
+    </section>
+
+    <div class="ta-grid sec">
+      <div class="card stat span-3 rv"><span class="stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><div class="stat-row"><div><small>Screens designed</small><strong>23</strong></div><span class="badge">End to end</span></div></div>
+      <div class="card stat span-3 rv"><span class="stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/></svg></span><div class="stat-row"><div><small>Flow stages</small><strong>6</strong></div><span class="badge gray">Sign-in → paid</span></div></div>
+      <div class="card stat span-3 rv"><span class="stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3"/></svg></span><div class="stat-row"><div><small>Primary action per screen</small><strong>1</strong></div><span class="badge ok">Rule</span></div></div>
+      <div class="card stat span-3 rv"><span class="stat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.8z"/></svg></span><div class="stat-row"><div><small>Bottom-bar tabs</small><strong>5</strong></div><span class="badge gray">Thumb reach</span></div></div>
+    </div>
+
+    <!-- problem -->
+    <p class="sec-label" id="problem"><i>01</i> Problem</p>
+    <div class="ta-grid">
+      <section class="card span-7 rv" aria-labelledby="h-problem">
+        <div class="card-h"><div><h2 id="h-problem">The work happens on site. The tool didn't.</h2><p>Why a refresh, not a reskin</p></div></div>
+        <div class="prose">
+          <p>A technician's day is a string of short visits: find the next job, get there, diagnose the appliance, prove the fault with photos, close the claim and get paid. Asmbel's claim workflow was built around a <strong>desktop portal</strong>, so much of that work waited until the technician was back at a desk.</p>
+          <p>The brief was to rethink the technician experience <strong>phone-first</strong>: every step of a claim reachable one-handed, between visits, with as little typing as possible.</p>
+        </div>
+        <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg><span>The app was still in design when this study was written, so there are no live usage numbers yet. The goals below are what the design was built to change.</span></div>
+      </section>
+      <section class="card span-5 rv" aria-labelledby="h-goals">
+        <div class="card-h"><div><h2 id="h-goals">What had to change</h2><p>Pain points → design goals</p></div></div>
+        <div class="alerts">
+          <div class="alert err"><span class="ai">!</span><div><h4>Jobs were hard to triage on the move</h4><p>New, active and finished work weren't separated, so the next job took digging.</p></div></div>
+          <div class="alert err"><span class="ai">!</span><div><h4>Claims stalled at the paperwork</h4><p>Diagnosis notes and photo proof were easiest to add from a desk, not on site.</p></div></div>
+          <div class="alert ok"><span class="ai">✓</span><div><h4>Goal: close a claim before leaving the house</h4><p>Accept, diagnose, upload and complete in one guided flow, on the phone.</p></div></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- users -->
+    <p class="sec-label" id="users"><i>02</i> The technician</p>
+    <section class="card rv" aria-labelledby="h-users">
+      <div class="card-h"><div><h2 id="h-users">Six jobs the app has to do for a technician</h2><p>Each one became a home-screen shortcut or a step in the claim flow</p></div><span class="badge gray">Primary user: field technician</span></div>
+      <div class="tasks">
+        <div class="task t-blue"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><h4>See today at a glance</h4><p>How many jobs are new, in progress and done, and which one is next.</p></div>
+        <div class="task t-green"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg></span><h4>Accept or decline a job</h4><p>Read the customer, appliance, warranty and slot, then decide in one tap.</p></div>
+        <div class="task t-orange"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h4>Get to the customer</h4><p>Address and directions straight from the job, no copying into maps.</p></div>
+        <div class="task t-purple"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><h4>Diagnose and prove it</h4><p>Record the fault and upload photos and documents while still on site.</p></div>
+        <div class="task t-sky"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 13h6M10 17h6"/></svg></span><h4>Close the claim, get paid</h4><p>Complete the claim and download the invoice from the same flow.</p></div>
+        <div class="task t-red"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><h4>Get unstuck</h4><p>An AI assistant for step-by-step diagnosis, plus human support when needed.</p></div>
+      </div>
+    </section>
+
+    <!-- flow -->
+    <p class="sec-label" id="flow"><i>03</i> Flow map</p>
+    <section class="card rv" aria-labelledby="h-flow">
+      <div class="card-h"><div><h2 id="h-flow">23 screens, grouped by where the technician is in their day</h2><p>Screen names as they appear in the Figma file</p></div><span class="badge">23 screens</span></div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th scope="col">Stage</th><th scope="col">Screens</th><th scope="col">What it answers</th><th scope="col">Share</th></tr></thead>
+          <tbody>
+            <tr><td>Get in</td><td><div class="scr"><span>01 Splash</span><span>02 Login</span><span>03 Forgot password</span><span>04 OTP verification</span><span>05 Onboarding form</span></div></td><td>“Am I set up to take jobs?”</td><td><div class="progress-mini" style="--w:22%"><i></i><b>5</b></div></td></tr>
+            <tr><td>Home</td><td><div class="scr"><span>06 Dashboard</span><span>07 Navigation window</span><span>21 Notifications</span></div></td><td>“What's on today, and what's next?”</td><td><div class="progress-mini" style="--w:13%"><i></i><b>3</b></div></td></tr>
+            <tr><td>Jobs</td><td><div class="scr"><span>11 My jobs — Active</span><span>12 My jobs — New</span><span>13 My jobs — Completed</span><span>14 Job details</span><span>15 Job acceptance / rejection</span></div></td><td>“Should I take this one?”</td><td><div class="progress-mini" style="--w:22%"><i></i><b>5</b></div></td></tr>
+            <tr><td>Claim</td><td><div class="scr"><span>16 Claim processing</span><span>17 Diagnosis &amp; document upload</span><span>18 Claim completion</span><span>19 Download invoice</span></div></td><td>“Is the fault proven and the claim closed?”</td><td><div class="progress-mini" style="--w:17%"><i></i><b>4</b></div></td></tr>
+            <tr><td>Help</td><td><div class="scr"><span>20 Contact support</span><span>22 AI chatbot</span></div></td><td>“I'm stuck on site. Who helps?”</td><td><div class="progress-mini" style="--w:9%"><i></i><b>2</b></div></td></tr>
+            <tr><td>Account</td><td><div class="scr"><span>08 My profile</span><span>09 Edit profile</span><span>10 Change password</span><span>23 Logout</span></div></td><td>“Are my details right?”</td><td><div class="progress-mini" style="--w:17%"><i></i><b>4</b></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg><span>Jobs and Claim make up nearly 40% of the screens, and that's where most of the design time went: it's the path a technician repeats several times a day.</span></div>
+    </section>
+
+    <!-- principles -->
+    <p class="sec-label" id="principles"><i>04</i> Design principles</p>
+    <section class="card rv" aria-labelledby="h-princ">
+      <div class="card-h"><div><h2 id="h-princ">Six rules every screen had to pass</h2><p>Pinned at the top of the Figma page, above all 23 screens</p></div></div>
+      <div class="princ">
+        <div class="pr"><span class="n">01</span><h4>Clean white surfaces</h4><p>Content sits on plain cards, so job details stay readable outdoors and in bright light.</p></div>
+        <div class="pr"><span class="n">02</span><h4>Blue means “act”</h4><p>One blue for every tappable action. If it's blue, it does something.</p></div>
+        <div class="pr"><span class="n">03</span><h4>4px max radius</h4><p>Tight, consistent corners give a precise, tool-like feel instead of a playful one.</p></div>
+        <div class="pr"><span class="n">04</span><h4>Thumb-friendly navigation</h4><p>A five-tab bottom bar and full-width buttons in the lower half of the screen.</p></div>
+        <div class="pr"><span class="n">05</span><h4>AI gets its own accent</h4><p>A blue-to-purple gradient marks AI help, so it never looks like a normal action.</p></div>
+        <div class="pr"><span class="n">06</span><h4>One primary action</h4><p>Each screen has exactly one main button. Everything else is secondary or a link.</p></div>
+      </div>
+    </section>
+
+    <!-- screens -->
+    <p class="sec-label" id="screens"><i>05</i> Key screens</p>
+    <section class="card rv" aria-labelledby="h-screens">
+      <div class="card-h"><div><h2 id="h-screens">From “what's next?” to “review request” in three screens</h2><p>Numbered callouts mark the decisions behind each screen</p></div></div>
+      <div class="shots">
+        <article class="shot">
+          <div class="shot-frame"><div class="dev"><img src="../public/Asmbel/dashboard.webp" alt="Home dashboard: Today's Jobs card showing 6 of 10, tiles for 12 upcoming, 32 completed and 3 claims pending, and six quick actions" width="390" height="844" loading="lazy">
+            <span class="mk" style="--x:62%;--y:37%">1</span><span class="mk" style="--x:33%;--y:50%">2</span><span class="mk" style="--x:95%;--y:83%">3</span></div></div>
+          <h3>Home: the day in one card</h3>
+          <ol><li><b>1</b>Today's progress (6/10) leads the screen, with pending and in-progress counts underneath.</li><li><b>2</b>Three tiles split the work: upcoming, completed and claims still waiting.</li><li><b>3</b>Six quick actions, AI assistant included, cover every task without opening a menu.</li></ol>
+        </article>
+        <article class="shot">
+          <div class="shot-frame"><div class="dev"><img src="../public/Asmbel/my-jobs.webp" alt="My jobs list with New, Active and Completed tabs, a search field and three active job cards" width="390" height="844" loading="lazy">
+            <span class="mk" style="--x:4%;--y:20%">1</span><span class="mk" style="--x:4%;--y:27%">2</span><span class="mk" style="--x:95%;--y:37%">3</span></div></div>
+          <h3>My jobs: triage at a glance</h3>
+          <ol><li><b>1</b>New, Active and Completed tabs replace one long mixed list.</li><li><b>2</b>Search by claim ID or appliance, the two things a technician actually remembers.</li><li><b>3</b>Each card shows claim ID, fault, time and distance, with “Continue job” one tap away.</li></ol>
+        </article>
+        <article class="shot">
+          <div class="shot-frame"><div class="dev"><img src="../public/Asmbel/job-details.webp" alt="Job details for claim CL-2048, AC not cooling, with customer, appointment, address, appliance and warranty, an Open directions link and a Review request button" width="390" height="844" loading="lazy">
+            <span class="mk" style="--x:32%;--y:18.5%">1</span><span class="mk" style="--x:88%;--y:50%">2</span><span class="mk" style="--x:88%;--y:84%">3</span></div></div>
+          <h3>Job details: decide with everything in view</h3>
+          <ol><li><b>1</b>A status chip and the fault in plain words come before any data.</li><li><b>2</b>Five facts (customer, slot, address, appliance, warranty) in one scannable list.</li><li><b>3</b>One primary button, “Review request”; directions stay a secondary link.</li></ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- iteration -->
+    <p class="sec-label" id="iteration"><i>06</i> Iteration</p>
+    <section class="card rv" aria-labelledby="h-iter">
+      <div class="card-h"><div><h2 id="h-iter">Same dashboard, two passes</h2><p>The flow pass proved the structure. The visual pass made it feel like a product.</p></div></div>
+      <div class="compare">
+        <div class="cmp">
+          <div class="cmp-h"><h3>Pass 1 · Flow</h3><span class="badge gray">Structure</span></div>
+          <div class="shot-frame"><div class="dev"><img src="../public/Asmbel/dashboard-v1.webp" alt="First-pass dashboard: greeting, an AI help card, three plain metric tiles, the next job and three quick actions" width="390" height="844" loading="lazy"></div></div>
+          <ul><li>Content order settled: help, today, next job, shortcuts.</li><li>Plain tiles, text icons, very little hierarchy.</li><li>Only three shortcuts; most tasks still behind the menu.</li></ul>
+        </div>
+        <span class="cmp-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        <div class="cmp">
+          <div class="cmp-h"><h3>Pass 2 · Visual direction</h3><span class="badge ok">Refined</span></div>
+          <div class="shot-frame"><div class="dev"><img src="../public/Asmbel/dashboard.webp" alt="" width="390" height="844" loading="lazy"></div></div>
+          <ul><li>One hero card for today's progress, so the main number reads first.</li><li>Colour-coded tiles and real icons separate the three counts.</li><li>Six quick actions and a central “+” to start a claim from anywhere.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- system -->
+    <p class="sec-label" id="system"><i>07</i> Design system</p>
+    <div class="ta-grid">
+      <section class="card span-7 rv" aria-labelledby="h-colors">
+        <div class="card-h"><div><h2 id="h-colors">Colour</h2><p>Few colours, each with one job</p></div></div>
+        <div class="sw">
+          <div class="swc"><i style="--c:#174ff5"></i><div><b>Action blue</b><span>#174FF5</span></div></div>
+          <div class="swc"><i style="--c:linear-gradient(135deg,#174ff5,#6e42ed)"></i><div><b>AI accent</b><span>#174FF5 → #6E42ED</span></div></div>
+          <div class="swc"><i style="--c:#171f2e"></i><div><b>Ink</b><span>#171F2E</span></div></div>
+          <div class="swc"><i style="--c:#6b7587"></i><div><b>Muted text</b><span>#6B7587</span></div></div>
+          <div class="swc"><i style="--c:#e0e5ed"></i><div><b>Border</b><span>#E0E5ED</span></div></div>
+          <div class="swc"><i style="--c:#f7fafc"></i><div><b>Surface</b><span>#F7FAFC</span></div></div>
+          <div class="swc"><i style="--c:#e8f0ff"></i><div><b>Status: active</b><span>#E8F0FF</span></div></div>
+          <div class="swc"><i style="--c:#fff4d6"></i><div><b>Status: new</b><span>Amber tint</span></div></div>
+        </div>
+      </section>
+      <section class="card span-5 rv" aria-labelledby="h-type">
+        <div class="card-h"><div><h2 id="h-type">Type &amp; components</h2><p>Manrope, four sizes, 4px corners</p></div></div>
+        <div class="typo">
+          <div class="typo-row"><b style="font:700 24px/1.2 var(--font);color:var(--title)">Job details</b><span>Title · 24 Bold</span></div>
+          <div class="typo-row"><b style="font:600 16px/1.3 var(--font);color:var(--title)">Today at a glance</b><span>Section · 16 Bold</span></div>
+          <div class="typo-row"><span style="font:500 14px/1.4 var(--font);color:var(--title);text-transform:none">AC not cooling</span><span>Body · 14 Medium</span></div>
+          <div class="typo-row"><span style="font:400 12px/1.4 var(--font);color:var(--muted);text-transform:none">Today · 10:30 AM · 2.4 mi</span><span>Meta · 11–12</span></div>
+        </div>
+        <div class="comp-demo" aria-label="Component samples: primary button, status chips and segmented tabs">
+          <span class="cd-btn">Review request</span><span class="cd-chip">Active</span><span class="cd-chip n">New request</span>
+          <span class="cd-tab"><span>New</span><span class="on">Active</span><span>Completed</span></span>
+        </div>
+      </section>
+    </div>
+
+    <!-- reflection -->
+    <p class="sec-label" id="reflection"><i>08</i> Reflection</p>
+    <section class="card rv" aria-labelledby="h-reflect">
+      <div class="card-h"><div><h2 id="h-reflect">What I'd tell the next designer on this project</h2><p>Honest notes, since the app hasn't shipped yet</p></div></div>
+      <div class="reflect">
+        <div class="rf"><span class="badge warn">The hard part</span><p>Fitting a desk-sized claim process into a phone without dropping steps. Splitting it into accept → diagnose → upload → complete kept every screen to one decision.</p></div>
+        <div class="rf"><span class="badge ok">What worked</span><p>Writing the six principles down. They gave every screen the same test, so “Which button is primary?” always had one answer.</p></div>
+        <div class="rf"><span class="badge">Next</span><p>Carry the pass-2 visual direction across all 23 screens, then test the claim flow with technicians on real jobs to measure time to close a claim.</p></div>
+      </div>
+    </section>
+
+    <a class="card next rv sec" href="healthcare_case_study.html">
+      <div class="next-txt"><small>Next case study</small><h3>Healthcare platform: one record, from booking to report.</h3><span>Read case study →</span></div>
+      <img src="../assets/og-healthcare.jpg" alt="" width="1200" height="630" loading="lazy">
+    </a>
+
+    <footer class="foot"><span>© Rakhi Das</span><span><a href="../index.html">Home</a> · <a href="mailto:dasrakhi303@gmail.com">dasrakhi303@gmail.com</a></span></footer>
+  </main>
+</div>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const tb = document.getElementById('themeBtn');
+  const label = () => tb.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  label();
+  tb.addEventListener('click', () => { const t = root.dataset.theme === 'dark' ? 'light' : 'dark'; root.dataset.theme = t; label(); try { localStorage.setItem('rk-theme', t); } catch (e) {} });
+
+  const side = document.getElementById('side'), btn = document.getElementById('menuBtn'), scrim = document.querySelector('.ta-scrim');
+  const setOpen = o => { side.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); };
+  btn.addEventListener('click', () => setOpen(!side.classList.contains('open')));
+  scrim.addEventListener('click', () => setOpen(false));
+  addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+
+  const links = [...document.querySelectorAll('#toc a')];
+  links.forEach(a => a.addEventListener('click', () => setOpen(false)));
+  const secs = links.map(a => document.getElementById(a.hash.slice(1)));
+  const onScroll = () => {
+    let i = 0;
+    secs.forEach((s, k) => { if (s && s.getBoundingClientRect().top < innerHeight * .35) i = k; });
+    links.forEach((a, k) => { a.classList.toggle('on', k === i); k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
+  };
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'}) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+})();
+</script>
+</body>
+</html>
