@@ -19,87 +19,88 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Work+Sans:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&display=swap">
+<link rel="stylesheet" href="ta.css">
 <script>try{var t=localStorage.getItem('rk-theme');var h=new Date().getHours();document.documentElement.dataset.theme=t||(h>=6&&h<18?'light':'dark')}catch(e){}document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<span class="progress" aria-hidden="true"></span>
 
-<aside class="side" id="side" aria-label="Case study sections">
-  <a class="home" href="../index.html#work"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg> Home</a>
-  <p class="side-title">QIIB banking</p>
-  <p class="side-sub">Fintech · Product design</p>
-  <nav class="toc">
-<a href="#overview"><i>01</i>Overview</a>
-<a href="#problem"><i>02</i>Key decisions</a>
-<a href="#screens"><i>03</i>Key screens</a>
-<a href="#outcome"><i>04</i>Outcome</a>
+<aside class="ta-side" id="side" aria-label="Case study sections">
+  <a class="ta-logo" href="../index.html#work"><b>R</b>Rakhi Das</a>
+  <p class="ta-menu-label">Case study</p>
+  <nav class="ta-nav" id="toc">
+    <a href="#overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Overview</a>
+    <a href="#problem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.8z"/></svg>Key decisions</a>
+    <a href="#screens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Key screens</a>
+    <a href="#outcome"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Outcome</a>
   </nav>
-  <div class="side-foot">
-    <a href="healthcare_case_study.html">Next: Healthcare platform →</a>
-    <a href="mailto:dasrakhi303@gmail.com">dasrakhi303@gmail.com</a>
+  <div class="ta-side-foot">
+    <div class="ta-promo">
+      <h4>Next case study</h4>
+      <p>One shared record, from booking to report.</p>
+      <a href="healthcare_case_study.html">Read next →</a>
+      <a class="alt" href="mailto:dasrakhi303@gmail.com">dasrakhi303@gmail.com</a>
+    </div>
   </div>
 </aside>
-<div class="scrim" aria-hidden="true"></div>
+<div class="ta-scrim" aria-hidden="true"></div>
 
-<div class="mnav glass" role="region" aria-label="Page navigation"><a href="../index.html#work"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg> Home</a><button type="button" id="tocBtn" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h6"/></svg> Sections</button></div>
-<div class="topbar" role="region" aria-label="Display settings"><div class="dn-wrap glass"><button class="dn" id="dn" role="switch" aria-checked="true" aria-label="Day. Switch to night"><span class="stars"></span><span class="knob"></span></button></div></div>
-
-<main id="main" class="cs-page">
-  <header class="cs-shell cs-hero split" id="overview">
-    <div class="hero-text">
-      <p class="cs-kicker cs-reveal">Fintech · Product design</p>
-      <h1 class="cs-hero-title cs-reveal">Bank onboarding in <span class="cs-em">three skippable screens</span>.</h1>
-      <p class="cs-hero-sub cs-reveal">A skippable three-screen onboarding into QIIB’s mobile banking app, opening onto accounts, partner services, an ATM locator and a live currency converter.</p>
-      <div class="cs-hero-actions cs-reveal"><a class="btn btn-primary" href="#screens">See the screens <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><span class="read">2 min read</span></div>
+<div class="ta-main">
+  <header class="ta-head">
+    <button class="ta-iconbtn ta-menu-btn" id="menuBtn" aria-controls="side" aria-expanded="false" aria-label="Open sections"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <div class="ta-crumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><a class="c-home" href="../index.html#work">Work</a><span class="c-home" aria-hidden="true">/</span><b>QIIB banking</b></div>
+    <div class="ta-head-r">
+      <button class="ta-iconbtn ta-theme" id="themeBtn" aria-label="Switch theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+      <a class="ta-user" href="../index.html#about"><img src="../assets/portrait.webp" alt="" width="44" height="44"><span>Rakhi Das</span></a>
     </div>
-    <figure class="hero-media cs-reveal"><picture><source srcset="../public/MobileBanking/qiib-devices.webp" type="image/webp"><img src="../public/MobileBanking/qiib-devices.png" alt="Two iPhones showing the QIIB currency converter with a live USD to QAR rate, and the home screen" width="2680" height="2160" fetchpriority="high" decoding="async"></picture></figure>
-    <dl class="cs-meta cs-reveal"><div><dt>Client</dt><dd>QIIB · via Sundew Solutions</dd></div><div><dt>Timeline</dt><dd>Nov 2025</dd></div><div><dt>Platform</dt><dd>Mobile app</dd></div><div><dt>I did</dt><dd>Research · UX/UI · Design system</dd></div></dl>
-    <div class="hero-tags cs-reveal"><div><span>Skills</span><ul class="skills" aria-label="Skills shown"><li>Onboarding</li><li>Benchmarking</li><li>User flows</li><li>Fintech UX</li><li>Design systems</li></ul></div></div>
   </header>
 
-  <section class="cs-sec cs-shell" id="problem" aria-labelledby="h-problem">
-    <div class="cs-reveal"><p class="cs-sec-label">01 — Key decisions</p><h2 class="cs-h2" id="h-problem">The calls I made, and why.</h2></div>
-    <blockquote class="cs-keycall cs-reveal"><small>The call that shaped it</small>Put Skip on the very first screen, so returning customers aren’t slowed down.</blockquote>
-    <ol class="pairs"><li class="pair cs-reveal" style="--i:0"><div class="pr"><small>The problem</small><p>Returning customers reinstalling the app shouldn’t have to sit through an introduction.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 01</small><p>Skip on the very first screen; Back replaces it once you’ve moved.</p></div></li><li class="pair cs-reveal" style="--i:1"><div class="pr"><small>The problem</small><p>New customers don’t know what the app can do for them yet.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 02</small><p>Screen two previews accounts, the ATM locator and partner services — the tabs they’ll land on.</p></div></li><li class="pair cs-reveal" style="--i:2"><div class="pr"><small>The problem</small><p>Credits and debits are easy to misread at a glance.</p></div><span class="link" aria-hidden="true"><svg viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h36M31 2l6 6-6 6"/></svg></span><div class="sl"><small>Decision 03</small><p>The home list separates them by arrow direction as well as by sign.</p></div></li></ol>
-  </section>
+  <main id="main" class="ta-content">
 
-  <section class="cs-sec cs-shell" id="screens" aria-labelledby="h-screens">
-    <div class="cs-reveal"><p class="cs-sec-label">02 — Key screens</p><h2 class="cs-h2" id="h-screens">The design.</h2></div>
-    <div class="cs-reveal"><div class="gallery" data-tabs><div class="g-tabs" role="tablist" aria-label="Screens"><button role="tab" id="gt-0" aria-controls="gp-0" aria-selected="true"><i>01</i>Home & converter</button><button role="tab" id="gt-1" aria-controls="gp-1" aria-selected="false" tabindex="-1"><i>02</i>Home in use</button></div><div class="g-panel" role="tabpanel" id="gp-0" aria-labelledby="gt-0"><button class="zoom" type="button" data-full="../public/MobileBanking/qiib-devices.png" aria-label="Enlarge: QIIB currency converter and home screen side by side"><picture><source srcset="../public/MobileBanking/qiib-devices.webp" type="image/webp"><img src="../public/MobileBanking/qiib-devices.png" alt="QIIB currency converter and home screen side by side" width="2680" height="2160" loading="lazy" decoding="async"></picture></button><div><h3>Home & converter</h3><ol class="callouts"><li>Home leads with balance and card, then Request and Transfer.</li><li>Credits and debits differ by arrow direction as well as sign.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-1" aria-labelledby="gt-1" hidden><button class="zoom" type="button" data-full="../public/Banking/bankingOnboarding.png" aria-label="Enlarge: The QIIB app home screen held in a hand"><img src="../public/Banking/bankingOnboarding.png" alt="The QIIB app home screen held in a hand" width="629" height="580" loading="lazy" decoding="async"></button><div><h3>Home in use</h3><ol class="callouts"><li>Balance, card and recent transactions on one screen.</li><li>Four destinations in the tab bar: Home, Partners, Locate, Converter.</li></ol></div></div></div></div>
-  </section>
+    <section id="overview" class="card hero rv" aria-labelledby="h-title">
+      <div class="hero-txt">
+        <div class="hero-badges"><span class="badge">Fintech</span><span class="badge gray">Product design</span><span class="badge gray">2 min read</span></div>
+        <h1 id="h-title">Bank onboarding in <span >three skippable screens</span>.</h1>
+        <p class="lead">A skippable three-screen onboarding into QIIB’s mobile banking app, opening onto accounts, partner services, an ATM locator and a live currency converter.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#screens">See the screens <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <a class="btn btn-ghost" href="#problem">Key decisions</a>
+        </div>
+        <dl class="meta"><div><dt>Client</dt><dd>QIIB · via Sundew Solutions</dd></div><div><dt>Timeline</dt><dd>Nov 2025</dd></div><div><dt>Platform</dt><dd>Mobile app</dd></div><div><dt>I did</dt><dd>Research · UX/UI · Design system</dd></div></dl>
+      </div>
+      <figure class="hero-art gen-art"><picture><source srcset="../public/MobileBanking/qiib-devices.webp" type="image/webp"><img src="../public/MobileBanking/qiib-devices.png" alt="Two iPhones showing the QIIB currency converter with a live USD to QAR rate, and the home screen" width="2680" height="2160" fetchpriority="high" decoding="async"></picture></figure>
+    </section>
 
-  <section class="cs-sec cs-shell" id="outcome" aria-labelledby="h-outcome">
-    <div class="cs-outcome cs-reveal"><p class="cs-sec-label">03 — Outcome</p><h2 id="h-outcome">What shipped.</h2>
-      <ol class="cs-outcome-list"><li><span>01</span><p>A three-screen onboarding with Skip or Back at every step.</p></li><li><span>02</span><p>Four destinations behind it: Home, Partners, Locate and Converter.</p></li><li><span>03</span><p>A live currency converter with rate trend and last-updated time.</p></li><li><span>04</span><p>All of it designed on one shared design system.</p></li></ol></div>
-    <div class="tradeoff cs-reveal"><small>The hard part</small><p>Guide new customers without slowing down returning ones: every onboarding step can be skipped, and the last step ends on doing — paying and sending — not reading.</p></div>
-    <a class="next cs-reveal" href="healthcare_case_study.html">
-      <div><small>Next case study</small><b>One shared record, from booking to report.</b><span class="go">Read Healthcare platform <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+    <section class="card sec rv skills-card" aria-label="Skills shown"><span class="sk-l">Skills shown</span><div class="hero-badges"><span class="badge gray">Onboarding</span><span class="badge gray">Benchmarking</span><span class="badge gray">User flows</span><span class="badge gray">Fintech UX</span><span class="badge gray">Design systems</span></div></section>
+
+    <p class="sec-label" id="problem"><i>01</i> Key decisions</p>
+    <section class="card rv" aria-labelledby="h-problem">
+      <div class="card-h"><div><h2 id="h-problem">The calls I made, and why.</h2><p>Each problem from research, and the decision that answered it</p></div><span class="badge gray">3 decisions</span></div>
+      <div class="keycall"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.5-.8z"/></svg><div><small>The call that shaped it</small><p>Put Skip on the very first screen, so returning customers aren’t slowed down.</p></div></div>
+      <div class="decs"><article class="dec"><span class="badge">Decision 01</span><div class="dec-row err"><b>The problem</b><p>Returning customers reinstalling the app shouldn’t have to sit through an introduction.</p></div><div class="dec-row ok"><b>The decision</b><p>Skip on the very first screen; Back replaces it once you’ve moved.</p></div></article><article class="dec"><span class="badge">Decision 02</span><div class="dec-row err"><b>The problem</b><p>New customers don’t know what the app can do for them yet.</p></div><div class="dec-row ok"><b>The decision</b><p>Screen two previews accounts, the ATM locator and partner services — the tabs they’ll land on.</p></div></article><article class="dec"><span class="badge">Decision 03</span><div class="dec-row err"><b>The problem</b><p>Credits and debits are easy to misread at a glance.</p></div><div class="dec-row ok"><b>The decision</b><p>The home list separates them by arrow direction as well as by sign.</p></div></article></div>
+    </section>
+
+    <p class="sec-label" id="screens"><i>02</i> Key screens</p>
+    <section class="card rv" aria-labelledby="h-screens">
+      <div class="card-h"><div><h2 id="h-screens">The design.</h2><p>Numbered notes explain what each screen is doing</p></div></div>
+      <div class="gallery" data-tabs><div class="g-tabs" role="tablist" aria-label="Screens"><button role="tab" id="gt-0" aria-controls="gp-0" aria-selected="true">Home & converter</button><button role="tab" id="gt-1" aria-controls="gp-1" aria-selected="false" tabindex="-1">Home in use</button></div><div class="g-panel" role="tabpanel" id="gp-0" aria-labelledby="gt-0"><a class="g-img" href="../public/MobileBanking/qiib-devices.png" target="_blank" rel="noopener" aria-label="Open full size: Home &amp; converter"><picture><source srcset="../public/MobileBanking/qiib-devices.webp" type="image/webp"><img src="../public/MobileBanking/qiib-devices.png" alt="QIIB currency converter and home screen side by side" width="2680" height="2160" loading="lazy" decoding="async"></picture></a><div class="g-txt"><h3>Home & converter</h3><ol><li><b>1</b>Home leads with balance and card, then Request and Transfer.</li><li><b>2</b>Credits and debits differ by arrow direction as well as sign.</li></ol></div></div><div class="g-panel" role="tabpanel" id="gp-1" aria-labelledby="gt-1" hidden><a class="g-img" href="../public/Banking/bankingOnboarding.png" target="_blank" rel="noopener" aria-label="Open full size: Home in use"><img src="../public/Banking/bankingOnboarding.png" alt="The QIIB app home screen held in a hand" width="629" height="580" loading="lazy" decoding="async"></a><div class="g-txt"><h3>Home in use</h3><ol><li><b>1</b>Balance, card and recent transactions on one screen.</li><li><b>2</b>Four destinations in the tab bar: Home, Partners, Locate, Converter.</li></ol></div></div></div>
+    </section>
+
+    <p class="sec-label" id="outcome"><i>03</i> Outcome</p>
+    <div class="ta-grid">
+      <section class="card span-7 rv" aria-labelledby="h-outcome"><div class="card-h"><div><h2 id="h-outcome">What shipped.</h2><p>What the design delivered</p></div></div><ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>A three-screen onboarding with Skip or Back at every step.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>Four destinations behind it: Home, Partners, Locate and Converter.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>A live currency converter with rate trend and last-updated time.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>All of it designed on one shared design system.</li></ul></section>
+      <section class="card span-5 rv"><div class="card-h"><div><h2>Reflection</h2></div></div><div class="reflect one"><div class="rf"><span class="badge warn">The hard part</span><p>Guide new customers without slowing down returning ones: every onboarding step can be skipped, and the last step ends on doing — paying and sending — not reading.</p></div></div></section>
+    </div>
+
+    <a class="card next rv sec" href="healthcare_case_study.html">
+      <div class="next-txt"><small>Next case study</small><h3>One shared record, from booking to report.</h3><span>Read case study →</span></div>
       <img src="../assets/og-healthcare.jpg" alt="" width="1200" height="630" loading="lazy">
     </a>
-  </section>
-</main>
 
-<dialog class="lightbox" id="lightbox" aria-label="Enlarged screen">
-  <img src="" alt="">
-  <p></p>
-  <button class="lb-btn lb-close" type="button" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
-  <button class="lb-btn lb-prev" type="button" aria-label="Previous screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button>
-  <button class="lb-btn lb-next" type="button" aria-label="Next screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>
-</dialog>
-
-<footer class="foot">
-  <div class="cs-shell foot-in">
-    <div><h2>let’s <em>talk</em></h2><p>Open to full-time product design roles, starting now.</p></div>
-    <div class="acts">
-      <a class="btn btn-primary" href="mailto:dasrakhi303@gmail.com">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <p class="quiet">dasrakhi303@gmail.com · <a href="../assets/Rakhi_Das_UIUX_Designer_Resume.pdf" target="_blank">Résumé (PDF)</a></p>
-    </div>
-  </div>
-  <div class="cs-shell foot-line"><span>© 2026 Rakhi Das</span><span><a href="https://www.linkedin.com/in/rakhi-das-183381158/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.behance.net/rakhidas1" target="_blank" rel="noopener">Behance ↗</a></span></div>
-</footer>
-<script src="case.js"></script>
+    <footer class="foot"><span>© Rakhi Das</span><span><a href="../index.html">Home</a> · <a href="../assets/Rakhi_Das_UIUX_Designer_Resume.pdf" target="_blank">Résumé (PDF)</a> · <a href="mailto:dasrakhi303@gmail.com">dasrakhi303@gmail.com</a></span></footer>
+  </main>
+</div>
+<script src="ta.js"></script>
 </body>
 </html>
